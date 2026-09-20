@@ -238,7 +238,7 @@ export const FutureHero: React.FC = () => {
 
             {/* View Resume Button */}
             <a
-              href="/Resumes/PRASATH_A_CV.pdf"
+              href="/Resume/Prasath_A_Full_Stack_Developer_Resume.pdf"
               target="_blank"
               // download="PRASATH_A_CV.pdf"
               rel="noopener noreferrer"
